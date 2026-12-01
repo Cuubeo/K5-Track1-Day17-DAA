@@ -1,12 +1,12 @@
 # Phân công nhóm DAA — Lab Day 17 (Case 6: Meeting notes)
 
-> Điền tên vào A / B / C. Phần "Mỗi người" là bắt buộc cá nhân, không chia được.
+> Phần "Mỗi người" là bắt buộc cá nhân, không chia được.
 
 | Vai | Người phụ trách |
 |---|---|
-| A — Lead hypothesis | Phan Bá An |
-| B — Lead interview guide | |
-| C — Lead repo & điều phối | |
+| A — Lead hypothesis | Phan Bá An (2A202603375) |
+| B — Lead interview guide | Bùi Anh Dũng (2A202603687) |
+| C — Lead repo & điều phối | Bùi Phước Anh (2A202604102) |
 
 ## Chặng 1 — Đặt giả thuyết (60')
 - **Cả 3:** 15' đầu tự nháp riêng, KHÔNG dùng AI.
