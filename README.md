@@ -105,28 +105,23 @@ Các thay đổi được kỳ vọng:
 "Cảm ơn bạn đã dành 15 phút. Nhóm mình đang tìm hiểu cách các nhóm học và làm việc phối hợp với nhau sau những buổi họp. Mình không bán gì và không có câu trả lời đúng hay sai. Mình chỉ muốn nghe chuyện thật đã xảy ra với bạn, kể cả những chỗ lộn xộn. Bạn cho phép mình ghi âm để nhóm nghe lại được không? Bản ghi chỉ dùng trong lớp, và bạn có thể dừng bất cứ lúc nào."
 
 ### 3.4 Story opener
-Kể mình nghe về lần gần nhất bạn họp nhóm và có chia việc cho mọi người: buổi đó họp về gì, và **sau khi họp xong thì chuyện gì xảy ra**?
+Kể mình nghe về lần gần nhất bạn họp nhóm và có chia việc cho mọi người: buổi đó họp về chuyện gì, có những ai, họp online hay trực tiếp? Từ đây hỏi theo dòng thời gian: **trong cuộc họp → sau cuộc họp → hệ lụy**.
 
 ### 3.5 Big 3 Questions
 
 | Điều cần học | Câu hỏi sẽ dùng |
 |---|---|
-| 1. Cách ghi lại và theo dõi việc hiện tại | "Ngay sau buổi họp đó, bạn đã làm gì để mọi người nắm phần việc của mình?" → "Bạn làm việc đó ở đâu, mất khoảng bao lâu?" → "Bạn có thể mở lại tin nhắn hoặc ghi chép hôm đó cho mình xem không?" → "Từ đó đến hạn, bạn đã phải nhắc ai, mấy lần?" |
-| 2. Nguyên nhân khi việc bị sót hoặc trễ (A hay B) | "Sau buổi họp đó, các phần việc diễn ra thế nào?" → nếu có phần trục trặc: "Kể mình nghe phần đó. Bạn phát hiện ra lúc nào, bằng cách nào?" → "Lúc đó người phụ trách nói gì về phần việc của họ?" → "Làm sao bạn biết họ đã biết hay chưa biết phần đó?" |
-| 3. Hậu quả và tần suất | "Chuyện đó kéo theo gì cho bạn và cho nhóm?" → "Lần gần nhất trước đó có chuyện tương tự là khi nào?" → "Bạn đã từng thử cách nào khác để chuyện đó không lặp lại chưa? Kết quả ra sao?" |
+| *(Trong cuộc họp)* | "Đến đoạn chia việc thì mọi người chia thế nào?" → "Có ai ghi lại phần đó không, ghi ở đâu?" |
+| 1. Cách ghi lại và theo dõi việc hiện tại | "Ngay sau khi họp xong, bạn đã làm gì?" → "Từ đó đến hạn, bạn đã phải nhắc ai, mấy lần?" |
+| 2. Nguyên nhân khi việc bị sót hoặc trễ (A hay B) | "Cuối cùng các phần việc diễn ra thế nào?" → nếu có phần trục trặc: "Lúc đó người phụ trách có nắm được phần việc và hạn của mình không? Sao bạn biết?" |
+| 3. Hậu quả và tần suất | "Chuyện đó kéo theo gì cho bạn và cho nhóm?" → "Lần gần nhất trước đó có chuyện tương tự là khi nào?" |
 
 ### 3.6 Probe bank
 - Lúc đó chuyện gì xảy ra tiếp theo?
-- Bạn đã làm gì?
 - Vì sao bạn chọn cách đó?
-- Phần nào khó nhất?
-- Bạn đã thử cách nào khác chưa?
-- Việc đó kéo theo hậu quả gì?
-- Lần gần nhất trước đó là khi nào?
+- Việc đó mất bạn khoảng bao lâu?
 - Bạn có thể mở lại tin nhắn hoặc ghi chép đó cho mình xem không?
-- Ngoài bạn, còn ai trong nhóm cũng làm việc này không?
-- Có lần nào bạn không nhắc không? Lúc đó chuyện gì xảy ra?
-- Bạn nói "thường thì…", vậy lần gần nhất cụ thể là khi nào?
+- Bạn đã thử cách nào khác chưa?
 
 ### 3.7 Ba phản xạ khi data lệch
 
