@@ -25,36 +25,82 @@ Người phù hợp để phỏng vấn: trong bảy ngày gần đây đã họ
 ## 2. Problem Hypothesis Brief
 
 ### 2.1 Solution
-- **Solution directive (nguyên văn):** …
-- **Capability trung tính:** …
+
+**Solution directive (nguyên văn):**
+
+Khi nhóm họp online, AI vào cuộc họp để ghi âm và chép lời. Khi cuộc họp kết thúc, AI dùng bản chép lời để:
+1. Viết biên bản tóm tắt các ý chính và quyết định.
+2. Nhận ra ai nhận việc gì, hạn khi nào.
+3. Gửi biên bản và danh sách việc vào nhóm chat.
+4. Nhắc từng người trước hạn.
+
+**Capability trung tính:**
+
+Giúp một nhóm chuyển những nội dung đã thống nhất trong quá trình thảo luận thành các cam kết công việc rõ ràng, bao gồm người chịu trách nhiệm, phạm vi công việc, deadline và các dependency liên quan; đồng thời hỗ trợ theo dõi việc thực hiện những cam kết đó đến khi hoàn thành.
+
+**Góc nhìn của nhóm:**
+
+Nhóm giả định rằng giá trị cốt lõi của solution không nằm ở việc tạo ra một bản ghi cuộc họp hoàn chỉnh, mà nằm ở khả năng thu hẹp khoảng cách giữa Discussion và Execution.
+
+Một cuộc họp chỉ thực sự tạo ra giá trị khi những gì được thảo luận có thể chuyển thành hành động cụ thể. Vì vậy, nhóm xem việc xác định ownership, scope và deadline là những capability quan trọng hơn việc đơn thuần tổng hợp nội dung.
 
 ### 2.2 Change
-Solution → … → … → Outcome
 
-Các thay đổi được kỳ vọng:
-1. …
-2. …
-3. …
+**Change Chain:**
+
+**Solution:** Chuyển nội dung cuộc họp thành các quyết định và cam kết công việc có cấu trúc.
+
+→ **1. Understanding:** Thành viên hiểu rõ quyết định đã chốt, trách nhiệm cá nhân, deadline và dependency.
+
+→ **2. Behavior:** Thành viên chủ động nhận việc, triển khai, phối hợp và cập nhật tiến độ.
+
+→ **3. Outcome:** Giảm task bị bỏ sót, giảm hiểu nhầm và cải thiện khả năng hoàn thành project đúng tiến độ.
+
+**Các thay đổi được kỳ vọng:**
+
+1. **Understanding – Thay đổi về nhận thức**
+
+   Mỗi thành viên nắm được những quyết định cuối cùng của nhóm, hiểu rõ phần việc mình cần thực hiện, phạm vi trách nhiệm, deadline và những công việc có liên quan hoặc phụ thuộc vào mình.
+
+2. **Behavior – Thay đổi về hành vi**
+
+   Thành viên chủ động tiếp nhận nhiệm vụ, triển khai công việc và cập nhật tiến độ. Team Leader giảm thời gian phải nhắc lại, hỏi lại hoặc phân công lại những công việc đã thống nhất.
+
+3. **Outcome – Thay đổi về kết quả**
+
+   Nhóm giảm tình trạng task bị bỏ sót, chồng chéo trách nhiệm hoặc chậm tiến độ. Nhờ đó, khả năng hoàn thành project đúng kế hoạch được cải thiện.
+
+**Critical Thinking – Những giả định cần kiểm chứng**
+
+Nhóm nhận thấy Change Chain trên đang chứa một số assumptions mà nhóm chưa có evidence để xác nhận:
+
+| Assumption | Câu hỏi cần kiểm chứng |
+|---|---|
+| Thông tin sau cuộc họp chưa đủ rõ | Thành viên có thực sự gặp khó khăn khi nhớ hoặc hiểu quyết định không? |
+| Thành viên chưa rõ ownership | Có thường xuyên xảy ra tình trạng không ai nhận trách nhiệm hoặc nhiều người nghĩ người khác sẽ làm không? |
+| Thiếu follow-up gây chậm tiến độ | Các task có thực sự bị trễ vì thiếu theo dõi hay do thiếu năng lực, thời gian và nguồn lực? |
+| Tự động hóa giúp cải thiện execution | Việc cung cấp task và reminder có thực sự khiến thành viên chủ động hơn không? |
 
 ### 2.3 Actor
 
 | Actor | Họ đang làm gì | Pain / hậu quả có thể có | Họ hưởng lợi thế nào |
 |---|---|---|---|
-| | | | |
-| | | | |
-| | | | |
+| Team Leader / Meeting Organizer | Điều phối họp, chia task, quản lý tiến độ | Tốn thời gian tổng hợp, phải liên tục hỏi tiến độ | Giảm công sức quản lý |
+| Meeting Participant | Tham gia thảo luận, tiếp nhận quyết định | Bỏ sót hoặc hiểu sai nội dung | Nắm được thông tin thống nhất |
+| Task Owner | Trực tiếp thực hiện công việc | Không rõ scope, dependency hoặc deadline | Biết chính xác trách nhiệm |
+| Project Manager | Theo dõi toàn bộ project | Khó kiểm soát nhiều đầu việc và trạng thái | Nhìn rõ tiến độ hơn |
 
-- **Actor chọn điều tra trước:** …
-- **Vì sao chọn nhánh này:** …
+- **Actor chọn điều tra trước:** Team Leader / Meeting Organizer
+- **Vì sao chọn nhánh này:** Là người nối thảo luận với thực thi: tổng hợp quyết định, phân công, theo dõi tiến độ. Muốn tìm hiểu việc điều phối sau họp có thực sự là gánh nặng đáng kể hay không.
 
 ### 2.4 Situation & Job
-- **Situation & Job:** Khi [tình huống], [actor] đang cố [việc cần hoàn thành] bằng cách [cách hiện tại]. …
-- **JTBD Hypothesis:** Khi [situation], tôi muốn [progress], để có thể [desired outcome]. …
+- **Situation & Job:** Khi cuộc họp project vừa kết thúc và nhóm đã thống nhất nhiều đầu việc thuộc các module khác nhau, Team Leader đang cố đảm bảo các quyết định thành task cụ thể và từng thành viên hiểu rõ phần việc của mình, bằng cách tổng hợp và phân phối qua ghi chú cá nhân, nhóm chat hoặc bảng việc / tài liệu chung.
+- **JTBD Hypothesis:** Khi cuộc họp project kết thúc với nhiều đầu việc đã thống nhất, tôi muốn mọi thành viên có cùng nhận thức về mục tiêu, trách nhiệm và deadline, để có thể giữ công việc của cả nhóm đồng bộ và đúng kế hoạch.
 
 ### 2.5 Pain — hai cách giải thích cạnh tranh
-- **Pain Hypothesis A — thông tin bị bỏ sót trong lúc họp:** Khi họp nhóm online và cần nắm ai nhận việc gì, hạn khi nào, thành viên nhóm gặp khó khăn trong việc ghi nhận đầy đủ các quyết định và phân công vì họ không thể vừa theo dõi, vừa tham gia thảo luận, vừa ghi chép trong một cuộc họp dài và lan man, cộng thêm âm thanh kém hoặc môi trường ồn khiến nghe không rõ. Điều đó dẫn đến bỏ sót hoặc hiểu sai việc của mình và của người khác, nên phải nhắn hỏi lại, làm sai việc hoặc trễ hạn.
+- **Pain Hypothesis A — thông tin bị bỏ sót trong lúc họp:** Khi họp nhóm online và cần nắm ai nhận việc gì, hạn khi nào, Team Leader gặp khó khăn trong việc ghi nhận đầy đủ các quyết định và phân công vì không thể vừa điều phối, vừa tham gia thảo luận, vừa ghi chép trong một cuộc họp dài và lan man, cộng thêm âm thanh kém hoặc môi trường ồn khiến nghe không rõ. Điều đó dẫn đến bỏ sót hoặc hiểu sai việc của các thành viên, nên leader phải nhắn hỏi lại, thành viên làm sai việc hoặc trễ hạn.
   - *Nếu A đúng, hướng giải quyết là:* ghi lại và tóm tắt nội dung cuộc họp (khớp với solution được giao).
-- **Pain Hypothesis B — việc không được chốt rõ ngay trong cuộc họp:** Khi kết thúc một cuộc họp nhóm, thành viên gặp khó khăn trong việc biết chắc ai nhận việc gì, hạn khi nào, vì trong cuộc họp việc chỉ được thảo luận chứ không được chốt rõ người phụ trách và hạn. Dù có ghi chép đầy đủ thì cũng không có phân công nào để ghi lại. Điều đó dẫn đến việc bị bỏ lửng, mỗi người hiểu một kiểu, và người chủ trì phải nhắn hỏi lại hoặc tự làm.
+- **Pain Hypothesis B — việc không được chốt rõ ngay trong cuộc họp:** Khi kết thúc một cuộc họp nhóm, Team Leader gặp khó khăn trong việc biết chắc ai nhận việc gì, hạn khi nào, vì trong cuộc họp việc chỉ được thảo luận chứ không được chốt rõ người phụ trách và hạn. Dù có ghi chép đầy đủ thì cũng không có phân công nào để ghi lại. Điều đó dẫn đến việc bị bỏ lửng, mỗi người hiểu một kiểu, và người chủ trì phải nhắn hỏi lại hoặc tự làm.
   - *Nếu B đúng, hướng giải quyết là:* thay đổi cách chốt việc trong cuộc họp. Tóm tắt bản chép lời không giúp được, vì bản chép lời không chứa phân công nào.
 - **Chọn điều tra trước:** B — **Lý do:** B thách thức trực tiếp giả định của solution (rằng phân công *có* được nói ra và chỉ cần ghi lại). Nếu B đúng, giá trị của AI chép lời và tóm tắt giảm mạnh, nên đây là giả thuyết rủi ro nhất cần kiểm tra sớm. Khi hỏi về lần họp gần nhất, câu chuyện của user cũng đồng thời cho evidence về A.
 
@@ -69,19 +115,26 @@ Các thay đổi được kỳ vọng:
 | Pattern có lặp | User kể được lần khác trước đó cũng xảy ra tương tự, và nhóm họp thường xuyên (hằng tuần hoặc hơn) | Chỉ xảy ra một lần, hoặc chỉ khi gặp điều kiện bất thường (một cuộc họp đặc biệt dài, mạng lỗi một lần) |
 
 ### 2.7 Chốt
-- **Problem Hypothesis mang sang Chặng 2:** …
-- **Điều gì phải đúng để giả thuyết đứng vững:** …
-- **Điều gì có thể khiến nhóm sửa / bác bỏ:** …
+- **Problem Hypothesis mang sang Chặng 2 (theo Pain B):** Sau một buổi họp nhóm có chia việc, Team Leader gặp khó khăn trong việc nắm chắc ai nhận việc gì, hạn khi nào, vì trong cuộc họp nhiều việc chỉ được thảo luận chứ chưa được chốt rõ người phụ trách và hạn. Điều đó dẫn đến leader phải tự tổng hợp và phân công lại sau họp, nhắc từng người, và việc bị bỏ lửng hoặc trễ.
+- **Điều gì phải đúng để giả thuyết đứng vững:** (1) Phân công thường chưa được chốt ngay trong cuộc họp; (2) leader đang tự làm bước "chốt sau họp" và việc đó tốn công đáng kể; (3) chuyện này lặp lại qua nhiều buổi họp, nhiều nhóm.
+- **Điều gì có thể khiến nhóm sửa / bác bỏ:** (1) Việc đã được chốt rõ trong họp nhưng bị sót hoặc ghi sai khi ghi lại → nghiêng về Pain A, solution chép lời và tóm tắt phù hợp hơn; (2) việc đã chốt rõ, ai cũng biết mà vẫn quên hoặc trì hoãn → vấn đề nằm ở cam kết và theo dõi, không ở việc chốt; (3) bảng việc / nhóm chat hiện tại đã đủ và leader không thấy tốn công.
+- **Ghi thêm sau Chặng 3 — 3 buổi phỏng vấn (P1–P3, xem `interview/`):**
+  - **Ủng hộ B:** P2 nói việc "không chia rõ trong meeting"; P3 kể trong họp chỉ có đầu việc chưa chốt, sau họp leader phải đọc lại biên bản, tổng hợp rồi mới chia việc lên sheet.
+  - **Ủng hộ A (phần nhỏ):** P3 ước tính biên bản sót khoảng 10% thông tin, lỗi mic và đường truyền khiến phải hỏi lại, có lần ghi sai.
+  - **Tín hiệu khác:** cả P2 và P3 đều phải nhắc thủ công vì thành viên quên hoặc không cập nhật sheet; P2 đã dùng AI (Claude) để điền phân công nhưng vẫn phải tự kiểm tra lại. P1 tự xử lý tốt (sheet + ưu tiên task chặn người khác), chưa lộ pain rõ.
+  - **Giới hạn:** chưa buổi nào neo được một cuộc họp cụ thể trong 7 ngày qua, nên đây mới là tín hiệu, chưa phải evidence mạnh.
 
 ### 2.8 Solution Parking Lot
 
 | # | Hướng giải quyết | AI / Không AI |
 |---|---|---|
-| 1 | | |
-| 2 | | |
-| 3 | | |
-| 4 | | |
-| 5 | | |
+| 1 | AI chép lời, tóm tắt và chia việc tự động (directive gốc) | AI |
+| 2 | 2 phút cuối buổi họp đọc lại "ai–gì–hạn" theo mẫu cố định | Không AI |
+| 3 | Luân phiên người ghi biên bản mỗi buổi | Không AI |
+| 4 | Bảng việc chung (Trello/Notion) có người phụ trách và hạn | Không AI |
+| 5 | Check-in giữa kỳ: mỗi người tự báo tiến độ trong nhóm chat | Không AI |
+| 6 | AI chỉ trích xuất việc từ tin nhắn chat, không cần ghi âm | AI |
+| 7 | AI không tự quyết định tất cả: những thông tin chưa rõ ràng được các thành viên xác nhận trước khi trở thành cam kết chính thức | AI |
 
 ---
 
@@ -92,7 +145,7 @@ Các thay đổi được kỳ vọng:
 | Điều cần học | Evidence cần tìm | Điều gì khiến nhóm xem lại giả thuyết |
 |---|---|---|
 | 1. Sau buổi họp, người theo dõi việc hiện đang ghi lại và theo dõi "ai–gì–hạn nào" bằng cách nào, tốn bao nhiêu công | Hành động cụ thể sau lần họp gần nhất: ai ghi, ghi ở đâu (nhóm chat, Docs, Notion, giấy), mất bao lâu, nhắc ai bao nhiêu lần. Tốt nhất là user mở lại được tin nhắn hoặc ghi chép hôm đó | Không ai ghi gì và cũng không sao, hoặc chỉ một tin nhắn nhóm chat là đủ, không thấy tốn công |
-| 2. **(Câu đáng sợ)** Khi việc bị sót hoặc trễ, nguyên nhân thật là **không rõ ai làm gì, hạn nào** (Pain A) hay **biết rõ nhưng vẫn trì hoãn hoặc ngại báo khó** (Pain B) | Một lần cụ thể việc bị sót, trễ hoặc làm trùng, và lúc đó người phụ trách **có biết** phần mình và hạn không, user biết điều đó bằng cách nào | Người phụ trách biết rõ phần mình và hạn nhưng vẫn trễ. Khi đó nghiêng về B, và biên bản tự động gần như không giúp được |
+| 2. **(Câu đáng sợ)** Khi việc bị sót hoặc trễ, nguyên nhân thật là **việc đã được nói trong họp nhưng bị sót hoặc ghi sai** (Pain A) hay **chính cuộc họp chưa chốt rõ ai làm, hạn nào** (Pain B) | Một lần cụ thể việc bị sót, trễ hoặc làm trùng: trong buổi họp phần đó **đã được chốt** người phụ trách và hạn chưa, và người phụ trách **có biết** phần mình không, user biết điều đó bằng cách nào | Phần việc chưa từng được chốt trong họp (nghiêng về B: chép lời và tóm tắt không giúp được). Hoặc việc đã chốt rõ, ai cũng biết mà vẫn trễ (vấn đề là cam kết và theo dõi, biên bản tự động cũng không giúp được) |
 | 3. Hậu quả và tần suất có đủ lớn để người theo dõi việc muốn thay đổi cách làm không | Hậu quả thật (phải làm thay, họp lại, trễ nộp, bị trừ điểm, căng thẳng trong nhóm), xảy ra nhiều lần hoặc ở nhiều nhóm. User đã từng tự tìm cách khác để xử lý | Chỉ xảy ra một lần, hậu quả không đáng kể, user chưa từng tìm cách nào khác |
 
 ### 3.2 Tuyển người
@@ -111,40 +164,49 @@ Kể mình nghe về lần gần nhất bạn họp nhóm và có chia việc ch
 
 | Điều cần học | Câu hỏi sẽ dùng |
 |---|---|
-| *(Trong cuộc họp)* | "Đến đoạn chia việc thì mọi người chia thế nào?" → "Có ai ghi lại phần đó không, ghi ở đâu?" |
-| 1. Cách ghi lại và theo dõi việc hiện tại | "Ngay sau khi họp xong, bạn đã làm gì?" → "Từ đó đến hạn, bạn đã phải nhắc ai, mấy lần?" |
-| 2. Nguyên nhân khi việc bị sót hoặc trễ (A hay B) | "Cuối cùng các phần việc diễn ra thế nào?" → nếu có phần trục trặc: "Lúc đó người phụ trách có nắm được phần việc và hạn của mình không? Sao bạn biết?" |
-| 3. Hậu quả và tần suất | "Chuyện đó kéo theo gì cho bạn và cho nhóm?" → "Lần gần nhất trước đó có chuyện tương tự là khi nào?" |
+| 1. Cách ghi lại và theo dõi việc hiện tại | "Ngay sau buổi họp đó, bạn đã làm gì để mọi người nắm phần việc của mình?" → "Bạn làm việc đó ở đâu, mất khoảng bao lâu?" → "Bạn có thể mở lại tin nhắn hoặc ghi chép hôm đó cho mình xem không?" → "Từ đó đến hạn, bạn đã phải nhắc ai, mấy lần?" |
+| 2. Nguyên nhân khi việc bị sót hoặc trễ (A hay B) | "Sau buổi họp đó, các phần việc diễn ra thế nào?" → nếu có phần trục trặc: "Kể mình nghe phần đó. Bạn phát hiện ra lúc nào, bằng cách nào?" → "Trong buổi họp, phần đó đã được chốt ai làm, hạn nào chưa, hay để bàn sau?" → "Lúc đó người phụ trách nói gì về phần việc của họ?" → "Làm sao bạn biết họ đã biết hay chưa biết phần đó?" |
+| 3. Hậu quả và tần suất | "Chuyện đó kéo theo gì cho bạn và cho nhóm?" → "Lần gần nhất trước đó có chuyện tương tự là khi nào?" → "Bạn đã từng thử cách nào khác để chuyện đó không lặp lại chưa? Kết quả ra sao?" |
 
 ### 3.6 Probe bank
 - Lúc đó chuyện gì xảy ra tiếp theo?
 - Vì sao bạn chọn cách đó?
 - Việc đó mất bạn khoảng bao lâu?
 - Bạn có thể mở lại tin nhắn hoặc ghi chép đó cho mình xem không?
+<<<<<<< HEAD
 - Bạn đã thử cách nào khác chưa?
-
+=======
+- Ngoài bạn, còn ai trong nhóm cũng làm việc này không?
+- Có lần nào bạn không nhắc không? Lúc đó chuyện gì xảy ra?
+- Bạn nói "thường thì…", vậy lần gần nhất cụ thể là khi nào?
+- Bạn đang dùng công cụ gì cho việc đó? Phần nào vẫn phải tự làm tay?
 ### 3.7 Ba phản xạ khi data lệch
 
 | User đưa ra | Phản xạ | Cách quay lại evidence |
 |---|---|---|
 | Lời khen | Deflect | Cảm ơn ngắn rồi quay lại việc họ đang làm hiện tại |
-| Câu chung chung / hứa tương lai | Anchor | "Lần gần nhất chuyện đó xảy ra là khi nào?" |
 | Ý tưởng / feature request | Dig | "Điều đó giúp bạn làm được gì? Hiện tại bạn xử lý ra sao?" |
 
 ### 3.8 Thay đổi sau phỏng vấn
 
 | Trước | Sau | Vì sao sửa |
 |---|---|---|
-| | | |
+| Khi phỏng vấn, người hỏi tự giới thiệu "nhóm làm case 6 meeting notes" (P2) | Bắt buộc đọc nguyên văn lời mở đầu 3.3, không nêu tên case, AI hay biên bản | Lộ hướng giải pháp khiến user trả lời xoay quanh chuyện ghi chép trong họp thay vì kể chuyện thật sau họp |
+| Mở bằng câu hỏi chung "dạo này có họp nhiều không / có hay tham gia họp không" (P2, P3) | Luôn mở bằng story opener 3.4; nếu user trả lời "thường thì…" thì anchor ngay về lần gần nhất | P2 và P3 không kể được một buổi họp cụ thể nào, toàn bộ câu trả lời ở dạng thói quen chung, khó dùng làm evidence |
+| Hỏi recruitment check lướt qua hoặc bỏ qua | Hỏi đủ 2 câu ở 3.2 trước khi hẹn; không đạt thì không phỏng vấn | Cả 3 buổi đều chưa xác nhận buổi họp nằm trong 7 ngày qua |
+| Câu hỏi gợi sẵn nguyên nhân: "có lỗi mic, tiếng ồn không?", "có sai sót nhỏ cần rà soát, hỏi qua hỏi lại không?" (P2, P3) | Hỏi mở: "Sau buổi đó, phần nào bạn phải hỏi lại người khác? Vì sao?" (thêm vào 3.6) | Câu dẫn dắt làm nhiễm evidence cho Pain A; user dễ đồng ý với nguyên nhân được gợi ý |
+| Định nghĩa Pain A/B ở 3.1 (không rõ việc / biết mà vẫn trễ) khác với 2.5 (bị sót trong họp / không được chốt trong họp) | Thống nhất 3.1 theo 2.5; thêm câu hỏi "Trong buổi họp, phần đó đã được chốt ai làm, hạn nào chưa, hay để bàn sau?" vào 3.5 | P2 và P3 cho thấy nhiều việc chưa được chốt trong họp; guide cũ không có câu nào phân biệt được A và B theo đúng giả thuyết nhóm chọn |
+| Kết thúc khi mới hỏi xong phần 1 (P1) | Trước khi chào, kiểm tra đã hỏi câu đáng sợ (Big 3 #2) và câu hậu quả, tần suất (Big 3 #3) | Buổi P1 không thu được hậu quả hay câu chuyện việc bị trượt nào |
+| Không hỏi về công cụ đang dùng | Thêm probe: "Bạn đang dùng công cụ gì cho việc đó? Phần nào vẫn phải tự làm tay?" | P2 tự kể đã dùng Claude để điền phân công nhưng vẫn phải kiểm tra lại; đây là workaround quan trọng mà guide không chủ động hỏi |
 
 ---
 
 ## 4. Practice Reflection
 
 ### Bùi Phước Anh — 2A202604102
-1. Câu hỏi nào đã giúp user kể một tình huống cụ thể? …
-2. Chỗ nào mình cần làm tốt hơn ở lần phỏng vấn thật? …
-3. Sau khi phỏng vấn, nhóm đã sửa Conversation Guide ở đâu và vì sao? …
+1. **Câu hỏi nào đã giúp user kể một tình huống cụ thể?** Câu "Sau những cuộc họp như thế thì các bạn thường phân chia công việc như thế nào, có gặp bất cập gì không?" giúp P3 kể lại cả luồng sau họp: đọc lại biên bản, tự tổng hợp, chia việc lên sheet rồi phải nhớ để nhắc từng người. Câu "Mọi người đã từng thử giải pháp nào chưa?" cũng lấy được workaround thật: cố ghi biên bản chuẩn hơn, chỗ nào miss thì bàn lại thêm một lần. Hai câu này hỏi về việc user đã làm, nên câu trả lời có hành động cụ thể thay vì ý kiến.
+2. **Chỗ nào mình cần làm tốt hơn ở lần phỏng vấn thật?** (1) Mình mở bằng "dạo gần đây nhóm có họp hành nhiều không" thay vì story opener "lần gần nhất", nên P3 trả lời toàn ở dạng thói quen chung ("thường thì", "hiện tại thì") và mình không neo được một buổi họp cụ thể trong 7 ngày qua. (2) Mình chưa hỏi recruitment check trước khi bắt đầu. (3) Câu hỏi về take note của mình gợi sẵn đáp án ("có sai sót nhỏ, cần rà soát, hỏi qua hỏi lại không?"), làm evidence cho Pain A bị nhiễm. (4) Mình chưa hỏi câu đáng sợ: phần việc bị sót đã được chốt ai làm, hạn nào trong họp chưa, nên chưa phân biệt chắc được A và B. (5) Mình kết thúc mà chưa xin liên lạc cho Day 19.
+3. **Sau khi phỏng vấn, nhóm đã sửa Conversation Guide ở đâu và vì sao?** Nhóm sửa 3.1 và kịch bản để định nghĩa Pain A/B khớp với 2.5, vì trước đó guide hỏi "không rõ việc hay biết mà vẫn trễ", không kiểm tra được giả thuyết B mà nhóm đã chọn. Nhóm thêm vào 3.5 câu "Trong buổi họp, phần đó đã được chốt ai làm, hạn nào chưa?", vì P2 và P3 đều cho thấy nhiều việc chưa được chốt trong họp. Nhóm thêm hai probe ở 3.6 (hỏi mở về chỗ phải hỏi lại, và về công cụ đang dùng) để tránh câu dẫn dắt như của mình. Nhóm cũng ghi vào 3.8 quy tắc: luôn mở bằng story opener và hỏi recruitment check trước khi hẹn.
 
 ### Phan Bá An — 2A202603375
 1. …
@@ -162,6 +224,9 @@ Kể mình nghe về lần gần nhất bạn họp nhóm và có chia việc ch
 
 | AI đã giúp gì | Ai dùng | Điểm sai / hời hợt | Nhóm đã tự sửa thế nào |
 |---|---|---|---|
-| Claude: tóm tắt đề bài, gợi ý phân công 3 người, tạo skeleton repo (cấu trúc file, template trống) | Bùi Phước Anh | | |
-| Claude: góp ý bản nháp Pain Hypothesis tự viết (hai ý ban đầu chưa cạnh tranh vì cùng dẫn tới một solution), rồi viết lại thành Pain Hypothesis A/B và Evidence Map (mục 2.5–2.6) | | | |
-| Claude: viết nháp Chặng 2 (Big 3, tiêu chí tuyển và recruitment check, lời mở đầu, story opener, câu hỏi Big 3, bổ sung probe bank — mục 3.1–3.6) dựa trên nháp Chặng 1 của Bùi Phước Anh | | | |
+| Claude: tóm tắt đề bài, gợi ý phân công 3 người, tạo skeleton repo (cấu trúc file, template trống) | Bùi Phước Anh | Không phát hiện điểm sai đáng kể | Nhóm rà lại và giữ nguyên cấu trúc |
+| Claude: góp ý Pain Hypothesis nhóm tự viết (hai ý ban đầu chưa cạnh tranh vì cùng dẫn tới một solution), rồi viết lại thành Pain Hypothesis A/B và Evidence Map (mục 2.5–2.6) | | Khi viết lại, Claude đổi định nghĩa A/B so với bản gốc (gốc: A = thiếu bản ghi chung, B = thiếu cam kết), trong khi mục 3.1 và kịch bản vẫn dùng kiểu cũ, nên repo có hai định nghĩa song song mà không ai nhận ra trước khi đi phỏng vấn | Sau phỏng vấn, nhóm phát hiện chỗ lệch và thống nhất toàn bộ theo 2.5 (sửa 3.1, 3.5, kịch bản, notes) |
+| Claude: viết Chặng 2 (Big 3, tiêu chí tuyển và recruitment check, lời mở đầu, story opener, câu hỏi Big 3, bổ sung probe bank — mục 3.1–3.6) dựa trên bản Chặng 1 của Bùi Phước Anh | | Câu đáng sợ trong guide phân biệt "không rõ việc / biết mà trễ", không khớp giả thuyết nhóm chọn ở 2.5; guide không có câu nào hỏi việc đã được chốt trong họp chưa, và không nhắc phải hỏi đủ Big 3 trước khi kết thúc | Thêm câu hỏi "phần đó đã được chốt chưa" vào 3.5 và kịch bản; thêm 2 probe vào 3.6; ghi các thay đổi vào 3.8 |
+| Claude: đặt câu hỏi gợi mở cho Chặng 1; xếp câu trả lời của An vào khung 2.1–2.4; viết lại câu JTBD; gợi ý ý "theo dõi cam kết tới hạn" ở 2.1; góp ý và sửa diễn đạt bản 2.1–2.2 | Phan Bá An | Ví dụ minh họa lấy từ app gọi xe, không liên quan Case 6; viết luôn cả Pain, Evidence, Parking Lot ngoài phần việc vai A | An hỏi lại để làm rõ ví dụ; yêu cầu bỏ 2.5–2.8 khỏi bản Claude viết, chỉ giữ 2.1–2.4; gửi bản viết lại 2.1 và 2.2; chọn các góp ý cần sửa (trong đó có chuyển một ý sang Parking Lot 2.8); nhóm chốt 2.1–2.4 |
+| Claude: gợi ý vai cho An theo PHAN_CONG.md; điền file, định dạng, commit và push; soạn dòng khai báo này | Phan Bá An | Ban đầu điền vai cho cả 3 người dù chưa hỏi nhóm | An yêu cầu chỉ giữ phần của mình, để trống vai B và C cho nhóm quyết |
+| Claude: sửa lỗi nhận dạng giọng nói và tách người nói trong 3 transcript phỏng vấn; điền 3 file `interview/<MSSV>-notes.md`; ghép mục 2.1–2.4 từ nhánh của An, viết 2.7, gộp 2.8 từ bản Chặng 1 của Phước Anh, viết bảng 3.8 và thống nhất nhãn Pain ở 3.1/3.5 | Bùi Phước Anh | Nghe sai nhiều từ (ví dụ "trạng du face", "workout", "nói lơi lơi", "chiếm khoảng 80%" thiếu chữ); xếp Pain A/B trong notes theo định nghĩa của kịch bản, lệch với 2.5; tự suy ra người phỏng vấn Bản ghi 5 | Phước Anh nghe lại bản ghi và sửa thành "build phase", "office hour", "80% thời gian", "thường xuyên"; xác nhận người phỏng vấn từng bản ghi; nhóm chốt dùng định nghĩa Pain ở 2.5; cả nhóm đọc lại và thống nhất nội dung 2.7, 3.8 |
