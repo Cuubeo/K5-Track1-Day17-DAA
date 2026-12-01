@@ -4,7 +4,7 @@
 
 | Vai | Người phụ trách |
 |---|---|
-| A — Lead hypothesis | |
+| A — Lead hypothesis | Phan Bá An |
 | B — Lead interview guide | |
 | C — Lead repo & điều phối | |
 
