@@ -32,10 +32,11 @@ Người được phỏng vấn phải ở **ngoài nhóm DAA**.
 ## 4. Phần 2 — Câu đáng sợ: vì sao việc bị trượt (4 phút)
 - "Sau buổi họp đó, các phần việc diễn ra thế nào?"
 - Nếu có phần trục trặc: "Kể mình nghe phần đó. Bạn phát hiện ra lúc nào, bằng cách nào?"
+- "Trong buổi họp, phần đó đã được chốt ai làm, hạn nào chưa, hay để bàn sau?"
 - "Lúc đó người phụ trách nói gì về phần việc của họ?"
 - "Làm sao bạn biết họ đã biết hay chưa biết phần đó?"
 
-🎯 Cần nghe ra được: người đó **không rõ** mình phải làm gì (Pain A), hay **biết rõ mà vẫn trễ** (Pain B)?
+🎯 Cần nghe ra được (theo README 2.5): việc **đã được nói trong họp nhưng bị sót hoặc ghi sai** (Pain A), hay **chính cuộc họp chưa chốt rõ ai làm, hạn nào** (Pain B)? Nếu việc đã chốt rõ, ai cũng biết mà vẫn trễ thì đó là vấn đề cam kết và theo dõi, ghi lại riêng.
 
 ## 5. Phần 3 — Hậu quả và tần suất (2 phút)
 - "Chuyện đó kéo theo gì cho bạn và cho nhóm?"
