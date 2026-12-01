@@ -13,7 +13,7 @@
 Người được phỏng vấn phải ở **ngoài nhóm DAA**.
 
 ## 1. Mở đầu (1 phút)
-> "Cảm ơn bạn đã dành 15 phút. Nhóm mình đang tìm hiểu cách các nhóm phối hợp với nhau sau những buổi họp. Không có câu trả lời đúng hay sai, mình chỉ muốn nghe chuyện thật đã xảy ra, kể cả những chỗ lộn xộn. Bạn cho mình ghi âm để nhóm nghe lại được không?"
+> "Cảm ơn bạn đã dành 15 phút. Nhóm mình đang tìm hiểu cách các nhóm học và làm việc phối hợp với nhau sau những buổi họp. Mình không bán gì và không có câu trả lời đúng hay sai. Mình chỉ muốn nghe chuyện thật đã xảy ra với bạn, kể cả những chỗ lộn xộn. Bạn cho phép mình ghi âm để nhóm nghe lại được không? Bản ghi chỉ dùng trong lớp, và bạn có thể dừng bất cứ lúc nào."
 
 ⚠️ **Không nhắc tới** AI, biên bản tự động hay nhắc việc tự động.
 
@@ -43,6 +43,8 @@ Người được phỏng vấn phải ở **ngoài nhóm DAA**.
 - "Bạn đã từng thử cách nào khác để chuyện đó không lặp lại chưa? Kết quả ra sao?"
 
 ## 6. Kết thúc (1 phút)
+Trước khi chào, kiểm tra xem đã hỏi về cách chốt việc trong buổi họp và, nếu có trục trặc, hậu quả và lần gần nhất chuyện tương tự xảy ra.
+
 > "Cảm ơn bạn nhiều. Nhóm mình có thể liên hệ lại bạn vào tuần sau không?"
 
 Xin liên lạc để dùng ở Day 19. Ghi vào file notes của mình, **không** đưa lên phần công khai.
@@ -53,6 +55,8 @@ Xin liên lạc để dùng ở Day 19. Ghi vào file notes của mình, **khôn
 - "Lúc đó chuyện gì xảy ra tiếp theo?"
 - "Vì sao bạn chọn cách đó?"
 - "Phần nào khó nhất?"
+- "Sau buổi đó, phần nào bạn phải hỏi lại người khác? Vì sao?"
+- "Bạn đang dùng công cụ gì cho việc đó? Phần nào vẫn phải tự làm tay?"
 - "Ngoài bạn, còn ai trong nhóm cũng làm việc này không?"
 - "Có lần nào bạn không nhắc không? Lúc đó chuyện gì xảy ra?"
 

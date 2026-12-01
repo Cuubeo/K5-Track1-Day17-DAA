@@ -122,7 +122,7 @@ Nhóm nhận thấy Change Chain trên đang chứa một số assumptions mà n
   - **Ủng hộ B:** P2 nói việc "không chia rõ trong meeting"; P3 kể trong họp chỉ có đầu việc chưa chốt, sau họp leader phải đọc lại biên bản, tổng hợp rồi mới chia việc lên sheet.
   - **Ủng hộ A (phần nhỏ):** P3 ước tính biên bản sót khoảng 10% thông tin, lỗi mic và đường truyền khiến phải hỏi lại, có lần ghi sai.
   - **Tín hiệu khác:** cả P2 và P3 đều phải nhắc thủ công vì thành viên quên hoặc không cập nhật sheet; P2 đã dùng AI (Claude) để điền phân công nhưng vẫn phải tự kiểm tra lại. P1 tự xử lý tốt (sheet + ưu tiên task chặn người khác), chưa lộ pain rõ.
-  - **Giới hạn:** chưa buổi nào neo được một cuộc họp cụ thể trong 7 ngày qua, nên đây mới là tín hiệu, chưa phải evidence mạnh.
+  - **Giới hạn:** P2 xác nhận sau phỏng vấn là có buổi họp chia việc trong 7 ngày qua, nhưng chưa buổi nào kể lại được một cuộc họp cụ thể, nên đây mới là tín hiệu, chưa phải evidence mạnh.
 
 ### 2.8 Solution Parking Lot
 
@@ -173,18 +173,19 @@ Kể mình nghe về lần gần nhất bạn họp nhóm và có chia việc ch
 - Vì sao bạn chọn cách đó?
 - Việc đó mất bạn khoảng bao lâu?
 - Bạn có thể mở lại tin nhắn hoặc ghi chép đó cho mình xem không?
-<<<<<<< HEAD
 - Bạn đã thử cách nào khác chưa?
-=======
+- Sau buổi đó, phần nào bạn phải hỏi lại người khác? Vì sao?
 - Ngoài bạn, còn ai trong nhóm cũng làm việc này không?
 - Có lần nào bạn không nhắc không? Lúc đó chuyện gì xảy ra?
 - Bạn nói "thường thì…", vậy lần gần nhất cụ thể là khi nào?
 - Bạn đang dùng công cụ gì cho việc đó? Phần nào vẫn phải tự làm tay?
+
 ### 3.7 Ba phản xạ khi data lệch
 
 | User đưa ra | Phản xạ | Cách quay lại evidence |
 |---|---|---|
 | Lời khen | Deflect | Cảm ơn ngắn rồi quay lại việc họ đang làm hiện tại |
+| Thói quen chung hoặc dự đoán | Anchor | “Bạn nhớ lần gần nhất chuyện đó xảy ra không? Hôm đó bạn đã làm gì?” |
 | Ý tưởng / feature request | Dig | "Điều đó giúp bạn làm được gì? Hiện tại bạn xử lý ra sao?" |
 
 ### 3.8 Thay đổi sau phỏng vấn
@@ -193,7 +194,7 @@ Kể mình nghe về lần gần nhất bạn họp nhóm và có chia việc ch
 |---|---|---|
 | Khi phỏng vấn, người hỏi tự giới thiệu "nhóm làm case 6 meeting notes" (P2) | Bắt buộc đọc nguyên văn lời mở đầu 3.3, không nêu tên case, AI hay biên bản | Lộ hướng giải pháp khiến user trả lời xoay quanh chuyện ghi chép trong họp thay vì kể chuyện thật sau họp |
 | Mở bằng câu hỏi chung "dạo này có họp nhiều không / có hay tham gia họp không" (P2, P3) | Luôn mở bằng story opener 3.4; nếu user trả lời "thường thì…" thì anchor ngay về lần gần nhất | P2 và P3 không kể được một buổi họp cụ thể nào, toàn bộ câu trả lời ở dạng thói quen chung, khó dùng làm evidence |
-| Hỏi recruitment check lướt qua hoặc bỏ qua | Hỏi đủ 2 câu ở 3.2 trước khi hẹn; không đạt thì không phỏng vấn | Cả 3 buổi đều chưa xác nhận buổi họp nằm trong 7 ngày qua |
+| Hỏi recruitment check lướt qua hoặc bỏ qua | Hỏi đủ 2 câu ở 3.2 trước khi hẹn; không đạt thì không phỏng vấn | Cả 3 buổi đều không xác nhận trong lúc phỏng vấn rằng buổi họp nằm trong 7 ngày qua (P2 chỉ xác nhận sau đó) |
 | Câu hỏi gợi sẵn nguyên nhân: "có lỗi mic, tiếng ồn không?", "có sai sót nhỏ cần rà soát, hỏi qua hỏi lại không?" (P2, P3) | Hỏi mở: "Sau buổi đó, phần nào bạn phải hỏi lại người khác? Vì sao?" (thêm vào 3.6) | Câu dẫn dắt làm nhiễm evidence cho Pain A; user dễ đồng ý với nguyên nhân được gợi ý |
 | Định nghĩa Pain A/B ở 3.1 (không rõ việc / biết mà vẫn trễ) khác với 2.5 (bị sót trong họp / không được chốt trong họp) | Thống nhất 3.1 theo 2.5; thêm câu hỏi "Trong buổi họp, phần đó đã được chốt ai làm, hạn nào chưa, hay để bàn sau?" vào 3.5 | P2 và P3 cho thấy nhiều việc chưa được chốt trong họp; guide cũ không có câu nào phân biệt được A và B theo đúng giả thuyết nhóm chọn |
 | Kết thúc khi mới hỏi xong phần 1 (P1) | Trước khi chào, kiểm tra đã hỏi câu đáng sợ (Big 3 #2) và câu hậu quả, tần suất (Big 3 #3) | Buổi P1 không thu được hậu quả hay câu chuyện việc bị trượt nào |
@@ -214,9 +215,9 @@ Kể mình nghe về lần gần nhất bạn họp nhóm và có chia việc ch
 3. …
 
 ### Bùi Anh Dũng — 2A202603687
-1. …
-2. …
-3. …
+1. **Câu hỏi nào giúp người tham gia kể cụ thể?** Khi mình hỏi việc điền tên vào sheet có tốn thời gian không, P2 kể rằng bạn ấy dùng Claude để điền phân công rồi tự kiểm tra ba thứ: đã giao đúng người chưa, đã đủ việc chưa và thời gian có hợp lý không. Mình hiểu được cách P2 làm việc, nhưng chưa hỏi tiếp để bạn ấy kể về một lần cụ thể.
+2. **Lần sau mình cần làm tốt hơn ở đâu?** Mình đã nêu tên case ngay khi mở đầu. Khi mình gợi ý lỗi mic hoặc tiếng ồn, P2 kể chuyện phải đổi nền tảng, nhưng mình vẫn chưa biết sự cố ấy có làm sót đầu việc nào không. Lần sau mình sẽ kiểm tra ngày họp, mời P2 kể lại buổi đó và hỏi “Chuyện gì xảy ra tiếp theo?” để bạn ấy tự nêu khó khăn.
+3. **Nhóm đã sửa guide ở đâu và vì sao?** P2 kể một thành viên làm xong việc thứ nhất rồi bỏ qua việc thứ hai trên Excel. Mình chưa hỏi trong buổi họp nhóm đã giao việc thứ hai cho ai và có chốt hạn chưa. Vì vậy, mục 3.5 thêm câu hỏi về người phụ trách và hạn ngay tại thời điểm họp. Mục 3.6 cũng thêm câu hỏi về công cụ và phần phải làm tay để lần sau tìm hiểu được những bước như việc P2 tự rà lại sheet.
 
 ---
 
@@ -224,6 +225,8 @@ Kể mình nghe về lần gần nhất bạn họp nhóm và có chia việc ch
 
 | AI đã giúp gì | Ai dùng | Điểm sai / hời hợt | Nhóm đã tự sửa thế nào |
 |---|---|---|---|
+| Codex rà soát mục 3, đồng bộ kịch bản, soạn reflection từ transcript P2 và chỉnh trạng thái tuyển | Bùi Anh Dũng | Transcript mô tả cách P2 thường giao việc nhưng chưa xác định ngày của buổi họp gần nhất | Notes ghi riêng vai trò đã xác nhận và mốc 7 ngày còn cần hỏi lại P2; Dũng đã hỏi lại và P2 xác nhận có buổi họp trong 7 ngày |
+| Claude: rà soát việc còn thiếu của vai B theo PHAN_CONG.md, soạn câu hỏi bổ sung cho P2, cập nhật notes P2 và các dòng liên quan ở 2.7, 3.8 | Bùi Anh Dũng | Ban đầu soạn cả một loạt câu hỏi gửi P2 dù transcript đã có, chưa nói rõ chỉ cần bổ sung phần còn thiếu | Dũng chỉ ra transcript đã có; chỉ bổ sung liên lạc và mốc 7 ngày do Dũng xác nhận với P2 |
 | Claude: tóm tắt đề bài, gợi ý phân công 3 người, tạo skeleton repo (cấu trúc file, template trống) | Bùi Phước Anh | Không phát hiện điểm sai đáng kể | Nhóm rà lại và giữ nguyên cấu trúc |
 | Claude: góp ý Pain Hypothesis nhóm tự viết (hai ý ban đầu chưa cạnh tranh vì cùng dẫn tới một solution), rồi viết lại thành Pain Hypothesis A/B và Evidence Map (mục 2.5–2.6) | | Khi viết lại, Claude đổi định nghĩa A/B so với bản gốc (gốc: A = thiếu bản ghi chung, B = thiếu cam kết), trong khi mục 3.1 và kịch bản vẫn dùng kiểu cũ, nên repo có hai định nghĩa song song mà không ai nhận ra trước khi đi phỏng vấn | Sau phỏng vấn, nhóm phát hiện chỗ lệch và thống nhất toàn bộ theo 2.5 (sửa 3.1, 3.5, kịch bản, notes) |
 | Claude: viết Chặng 2 (Big 3, tiêu chí tuyển và recruitment check, lời mở đầu, story opener, câu hỏi Big 3, bổ sung probe bank — mục 3.1–3.6) dựa trên bản Chặng 1 của Bùi Phước Anh | | Câu đáng sợ trong guide phân biệt "không rõ việc / biết mà trễ", không khớp giả thuyết nhóm chọn ở 2.5; guide không có câu nào hỏi việc đã được chốt trong họp chưa, và không nhắc phải hỏi đủ Big 3 trước khi kết thúc | Thêm câu hỏi "phần đó đã được chốt chưa" vào 3.5 và kịch bản; thêm 2 probe vào 3.6; ghi các thay đổi vào 3.8 |
